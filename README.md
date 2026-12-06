@@ -1,6 +1,6 @@
 # Hi, I'm Alex Yuan👋
 
-I’m an undergraduate at Tongji University studying embodied intelligence and mechanistic interpretability. How does a robot decide where to reach, and which parts of its network shape that movement?
+I’m an undergraduate at Tongji University studying embodied intelligence and mechanistic interpretability. 
 
 [**Personal website · 个人网站**](https://alexyuanch.github.io/) · [Try the interactive demo · 体验交互演示](https://alexyuanch.github.io/#action-demo)
 
