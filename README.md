@@ -2,7 +2,7 @@
 
 I’m an undergraduate at Tongji University studying embodied intelligence and mechanistic interpretability. 
 
-[**Personal website · 个人网站**](https://alexyuanch.github.io/) · [Try the interactive demo · 体验交互演示](https://alexyuanch.github.io/#action-demo)
+[**alexyuanch.github.io**](https://alexyuanch.github.io/) · [Try the interactive demo · 体验交互演示](https://alexyuanch.github.io/#action-demo)
 
 [![A highlighted network path drives the robot arm as it picks up, moves and releases an object.](https://raw.githubusercontent.com/AlexYuanch/alexyuanch.github.io/main/assets/signal-to-action.gif)](https://alexyuanch.github.io/#action-demo)
 
