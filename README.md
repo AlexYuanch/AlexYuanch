@@ -9,5 +9,5 @@ I’m an undergraduate at Tongji University studying embodied intelligence and m
 ### Projects
 
 - [Arno Atlas](https://github.com/AlexYuanch/arno-atlas) — Explore Florence’s architecture in 3D.
-- [DewDial](https://github.com/AlexYuanch/dewdial) — A HarmonyOS smartwatch project.
-- [ScholarSearch](https://github.com/AlexYuanch/scholar_search) — Explore scholar profiles and collaboration networks.
+- [DewDial](https://github.com/AlexYuanch/dewdial) — A HarmonyOS smartwatch project. [Live demo](https://alexyuanch.github.io/dewdial/)
+- [ScholarSearch](https://github.com/AlexYuanch/scholar_search) — Explore scholar profiles and collaboration networks. [Live demo](https://8.153.91.160/)
