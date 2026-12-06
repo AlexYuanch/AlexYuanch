@@ -6,6 +6,10 @@ I’m an undergraduate at Tongji University studying embodied intelligence and m
 
 [![A highlighted network path drives the robot arm as it picks up, moves and releases an object.](https://raw.githubusercontent.com/AlexYuanch/alexyuanch.github.io/main/assets/signal-to-action.gif)](https://alexyuanch.github.io/#action-demo)
 
+### Publications
+
+No publications yet.
+
 ### Projects
 
 - [Arno Atlas](https://github.com/AlexYuanch/arno-atlas) — Explore Florence’s architecture in 3D.
